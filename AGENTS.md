@@ -8,6 +8,8 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+This is an Astro project in the version ^7.1.3. If you don´t know something about Astro, check the documentation.
+
 ## Documentation
 
 Full documentation: https://docs.astro.build
